@@ -1,0 +1,8 @@
+{
+  "name": "Remix TripMate AI",
+  "description": "Explore More. Plan Smarter. Travel Better. An intelligent travel planning platform with AI travel chat, personalized itineraries, destination explorer, flight \u0026 hotel comparison, interactive maps, and INR budget tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "users": [
+    {
+      "id": "user_demo_traveler",
+      "name": "Aarav Mehta",
+      "email": "demo@tripmate.ai",
+      "passwordHash": "c616f712d0e9f83efdbe2e3154a3041f:53140a1b75e6bc39850a25f05cf4bbf8ff2a70c3658c3b0c48f75d6b6113b2ece7a78b399690b1bdcb0d22e879d42b1016895639f7435c01afc7ab9d4bb5e33b",
+      "avatarUrl": "",
+      "homeCity": "Bengaluru",
+      "preferences": {
+        "travelStyle": [
+          "Coastal",
+          "Culture",
+          "Food"
+        ],
+        "dietary": "Vegetarian-friendly",
+        "preferredBudget": "Moderate (₹25,000 – ₹60,000)",
+        "currency": "INR"
+      },
+      "createdAt": "2026-12-21T13:52:00.603Z",
+      "updatedAt": "2026-12-21T13:52:00.603Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "9020957f2208c660ec2d6d280ba12d965f2416435ddfceca332492a562e9a87b",
+      "userId": "user_demo_traveler",
+      "createdAt": "2026-12-21T13:52:07.795Z",
+      "expiresAt": "2027-01-04T13:52:07.795Z"
+    }
+  ],
+  "resetTokens": [],
+  "trips": [
+    {
+      "id": "trip_demo_kerala",
+      "userId": "user_demo_traveler",
+      "title": "Kerala Backwaters & Tea Hills",
+      "origin": "Bengaluru",
+      "destination": "Alleppey & Munnar, Kerala",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-20",
+      "travellers": 2,
+      "preferences": [
+        "Nature",
+        "Relaxation",
+        "Local Food"
+      ],
+      "budgetInr": 42000,
+      "budgetBreakdown": {
+        "transportation": 9500,
+        "hotel": 16500,
+        "food": 7000,
+        "activities": 6000,
+        "other": 3000
+      },
+      "notes": "Overnight houseboat on day 2, sunrise tea estate walk in Munnar.",
+      "status": "Confirmed",
+      "createdAt": "2026-12-21T13:52:00.603Z",
+      "updatedAt": "2026-12-21T13:52:00.603Z"
+    },
+    {
+      "id": "trip_demo_jaipur",
+      "userId": "user_demo_traveler",
+      "title": "Pink City Heritage Weekend",
+      "origin": "Mumbai",
+      "destination": "Jaipur, Rajasthan",
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-15",
+      "travellers": 3,
+      "preferences": [
+        "Heritage",
+        "Architecture",
+        "Shopping"
+      ],
+      "budgetInr": 54000,
+      "budgetBreakdown": {
+        "transportation": 18000,
+        "hotel": 18000,
+        "food": 8000,
+        "activities": 6500,
+        "other": 3500
+      },
+      "notes": "Visit Amber Fort early morning to beat the crowd.",
+      "status": "Planning",
+      "createdAt": "2026-12-21T13:52:00.603Z",
+      "updatedAt": "2026-12-21T13:52:00.603Z"
+    }
+  ],
+  "itineraries": [
+    {
+      "id": "itin_demo_kerala",
+      "userId": "user_demo_traveler",
+      "tripId": "trip_demo_kerala",
+      "title": "4-Day Kerala Coastal & Backwaters Plan",
+      "destination": "Alleppey & Kochi, Kerala",
+      "daysCount": 4,
+      "travellers": 2,
+      "budgetInr": 42000,
+      "summary": "Balanced coastal escape pairing Fort Kochi heritage streets with an Alleppey backwater houseboat and quiet beach sunsets.",
+      "budgetBreakdown": {
+        "transportation": 9500,
+        "hotel": 16500,
+        "food": 7000,
+        "activities": 6000,
+        "other": 3000
+      },
+      "travelTips": [
+        "Pre-book an AC houseboat berth during December–February peak season.",
+        "Carry light cotton clothing and reef-safe sunscreen for the backwaters.",
+        "Try karimeen pollichathu and appam with stew at family-run waterfront kitchens."
+      ],
+      "days": [
+        {
+          "day": 1,
+          "theme": "Fort Kochi Heritage & Harbour Light",
+          "morning": {
+            "title": "Arrive in Kochi & Fort Kochi Walking Loop",
+            "description": "Stroll past Chinese fishing nets, Santa Cruz Basilica, and shaded Portuguese bungalows.",
+            "location": "Fort Kochi",
+            "costInr": 1200
+          },
+          "afternoon": {
+            "title": "Jew Town & Spice Warehouse Exploration",
+            "description": "Browse antique lanes, Paradesi Synagogue exterior, and cardamom spice traders.",
+            "location": "Mattancherry",
+            "costInr": 1400,
+            "foodTip": "Lunch at a café on Princess Street serving Kerala prawn or vegetable curry."
+          },
+          "evening": {
+            "title": "Marine Drive Sunset & Kathakali Performance",
+            "description": "Catch golden hour along the harbour followed by a traditional dance show.",
+            "location": "Kochi Cultural Centre",
+            "costInr": 1600
+          },
+          "foodRecommendations": [
+            "Appam & Vegetable Stew",
+            "Malabar Parotta",
+            "Filter Coffee at Kashi Art Café"
+          ],
+          "estimatedDailyCostInr": 4200
+        },
+        {
+          "day": 2,
+          "theme": "Alleppey Backwaters & Houseboat Stay",
+          "morning": {
+            "title": "Scenic Drive to Alleppey Pier",
+            "description": "Transfer south past paddy fields and board your traditional kettuvallam houseboat.",
+            "location": "Punnamada Jetty, Alleppey",
+            "costInr": 2200
+          },
+          "afternoon": {
+            "title": "Drift Through Vembanad Canals",
+            "description": "Watch village life unfold along narrow palm-lined waterways with fresh onboard lunch.",
+            "location": "Vembanad Lake",
+            "costInr": 4800,
+            "foodTip": "Traditional Kerala Sadhya served on a banana leaf aboard the boat."
+          },
+          "evening": {
+            "title": "Anchored Twilight Dinner on Deck",
+            "description": "Quiet evening watching lanterns reflect across calm backwater ripples.",
+            "location": "Kuttanad Backwaters",
+            "costInr": 1500
+          },
+          "foodRecommendations": [
+            "Banana Leaf Sadhya",
+            "Karimeen Pollichathu",
+            "Fresh Tender Coconut Water"
+          ],
+          "estimatedDailyCostInr": 8500
+        },
+        {
+          "day": 3,
+          "theme": "Marari Beach & Slow Coastal Living",
+          "morning": {
+            "title": "Morning Canoe Paddle & Breakfast",
+            "description": "Take a silent narrow-canal shikhara ride to spot kingfishers before checkout.",
+            "location": "Alleppey Canals",
+            "costInr": 1300
+          },
+          "afternoon": {
+            "title": "Relaxed Afternoon at Marari Beach",
+            "description": "Unwind beneath coconut palms on one of Kerala’s quietest stretches of shoreline.",
+            "location": "Mararikulam",
+            "costInr": 2200,
+            "foodTip": "Coastal grill lunch with fresh lime soda near Marari village."
+          },
+          "evening": {
+            "title": "Ayurvedic Herbal Spa & Sunset Walk",
+            "description": "Book a restorative Abhyanga massage and enjoy a breezy shoreline dinner.",
+            "location": "Marari Coast",
+            "costInr": 2500
+          },
+          "foodRecommendations": [
+            "Kerala Fish Molee",
+            "Puttu & Kadala Curry",
+            "Jackfruit Chips"
+          ],
+          "estimatedDailyCostInr": 6000
+        },
+        {
+          "day": 4,
+          "theme": "Alappuzha Lighthouse & Departure",
+          "morning": {
+            "title": "Alappuzha Lighthouse & Local Market",
+            "description": "Pick up coir crafts, banana chips, and spices before your return journey.",
+            "location": "Alappuzha Town",
+            "costInr": 900
+          },
+          "afternoon": {
+            "title": "Transfer to Kochi Airport / Station",
+            "description": "Relaxed lunch en route to Ernakulam before boarding your flight or train home.",
+            "location": "Ernakulam",
+            "costInr": 2400
+          },
+          "evening": {
+            "title": "Homeward Journey",
+            "description": "Arrive back with memories and saved photo notes in TripMate AI.",
+            "location": "Bengaluru",
+            "costInr": 0
+          },
+          "foodRecommendations": [
+            "Pazham Pori (Banana Fritters)",
+            "Nadan Veg Biryani"
+          ],
+          "estimatedDailyCostInr": 3300
+        }
+      ],
+      "createdAt": "2026-12-21T13:52:00.603Z"
+    }
+  ],
+  "savedDestinations": [
+    {
+      "id": "save_demo_1",
+      "userId": "user_demo_traveler",
+      "destinationId": "ladakh",
+      "name": "Leh & Pangong Lake",
+      "country": "India",
+      "category": "Mountains",
+      "estimatedCostInr": 38000,
+      "bestTime": "May – September",
+      "imageKey": "ladakh",
+      "notes": "Bucket list high-altitude road trip.",
+      "savedAt": "2026-12-21T13:52:00.603Z"
+    },
+    {
+      "id": "save_demo_2",
+      "userId": "user_demo_traveler",
+      "destinationId": "bali",
+      "name": "Bali Coast & Ubud",
+      "country": "Indonesia",
+      "category": "Islands",
+      "estimatedCostInr": 68000,
+      "bestTime": "April – October",
+      "imageKey": "bali",
+      "notes": "Great for a 6-day cliff and temple escape.",
+      "savedAt": "2026-12-21T13:52:00.603Z"
+    }
+  ],
+  "chatHistory": []
+}
